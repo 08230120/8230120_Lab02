@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lhazom | About Me</title>
+  <link rel="stylesheet" href="C:\Users\itech\Desktop\Lab 2\lab 2 style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <h1 class="logo">Lhazom</h1>
+    <ul class="nav-links">
+      <li><a href="C:\Users\itech\Desktop\Lab 2\about me.html" class="active">About</a></li>
+      <li><a href="C:\Users\itech\Desktop\Lab 2\education.html">Education</a></li>
+      <li><a href="C:\Users\itech\Desktop\Lab 2\skills.html">Skills</a></li>
+      <li><a href="C:\Users\itech\Desktop\Lab 2\project.html">Projects</a></li>
+      <li><a href="C:\Users\itech\Desktop\Lab 2\contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2 class="typewriter">Hello, I am <span>Lhazom</span> 👋</h2>
+  <p class="tagline">B.Ed in ICT • Explorer • Creative Soul</p>
+</section>
+
+<section id="about" class="section glass">
+  <h2>About Me</h2>
+
+  <!-- Just the three pictures -->
+  <div class="about-3pics">
+    <img src="C:\Users\itech\Desktop\Lab 2\about me.jpg" alt="Basketball">
+    <img src="C:\Users\itech\Desktop\Lab 2\ME.jpg" alt="Hiking">
+    <img src="C:\Users\itech\Desktop\Lab 2\pro pic.jpg" alt="Swimming">
+  </div>
+
+  <p class="bio">
+    Hi, I’m <strong>Lhazom</strong>, a third-year Bachelor of Education (ICT) student at
+    <strong>Samtse College of Education</strong>.  
+    I enjoy exploring new experiences and bringing creativity into everything I do.
+  </p>
+
+  <!-- Favourite song with video -->
+  <button class="btn" id="showSongs">🎶</button>
+  <div id="songBox" class="hidden glass">
+    <h3> Open Arms</h3>
+    <video controls width="320">
+      <source src="C:\Users\itech\Desktop\Lab 2\fav song.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</section>
+
+<footer><p>© 2025 Lhazom</p></footer>
+
+<script>
+  document.getElementById("showSongs").addEventListener("click", ()=>{
+    document.getElementById("songBox").classList.toggle("hidden");
+  });
+</script>
+</body>
+</html>
