@@ -28,7 +28,6 @@
 <section id="about" class="section glass">
   <h2>About Me</h2>
 
-  <!-- Just the three pictures -->
   <div class="about-3pics">
     <img src="aboutme.jpg" alt="Basketball">
     <img src="ME.jpg" alt="Hiking">
@@ -41,12 +40,11 @@
     I enjoy exploring new experiences and bringing creativity into everything I do.
   </p>
 
-  <!-- Favourite song with video -->
-  <button class="btn" id="showSongs">🎶</button>
+  <button class="btn" id="showSongs">🎶 Favourite Song</button>
   <div id="songBox" class="hidden glass">
-    <h3> Open Arms</h3>
+    <h3>Open Arms</h3>
     <video controls width="320">
-      <source src="Tavsong.mp4" type="video/mp4">
+      <source src="favsong.mp4" type="video/mp4">
       Your browser does not support the video tag.
     </video>
   </div>
@@ -55,9 +53,9 @@
 <footer><p>© 2025 Lhazom</p></footer>
 
 <script>
-  document.getElementById("showSongs").addEventListener("click", ()=>{
-    document.getElementById("songBox").classList.toggle("hidden");
-  });
+document.getElementById("showSongs").addEventListener("click", () => {
+  document.getElementById("songBox").classList.toggle("hidden");
+});
 </script>
 </body>
 </html>
